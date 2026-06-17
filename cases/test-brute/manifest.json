@@ -1,0 +1,29 @@
+{
+  "case_id": "test-brute",
+  "title": "SOC Incident: Password spray attack against domain controller",
+  "description": "Password spray attack against domain controller",
+  "timestamp": "2026-06-16T12:05:16.392253",
+  "difficulty": "medium",
+  "ground_truth": {
+    "root_cause": "weak_password",
+    "containment_priority": [
+      "block_ip",
+      "disable_account",
+      "force_password_reset"
+    ],
+    "evidence_checklist": [
+      "windows_events",
+      "memory_dump"
+    ],
+    "key_iocs": [
+      "203.0.113.45"
+    ],
+    "mitre_techniques": [
+      "T1110.003"
+    ]
+  },
+  "logs": [
+    "brute-force_events.log"
+  ],
+  "artifacts": []
+}

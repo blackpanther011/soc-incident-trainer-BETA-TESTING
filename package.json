@@ -1,0 +1,16 @@
+{
+  "name": "soc-trainer",
+  "version": "5.0.0",
+  "description": "AI-powered SOC incident-response training range — static, personal, or full company deployment.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}
